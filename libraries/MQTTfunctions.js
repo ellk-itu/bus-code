@@ -28,6 +28,11 @@ function connectMQTT() {
           console.log(`Subscribed to ${to[0].topic}`);
         }
       });
+      client.subscribe(topic + "2", (err, to) => {
+        if (!err) {
+          console.log(`Subscribed to ${to[0].topic}`);
+        }
+      });
     }
 
     console.log("MQTT OK");
